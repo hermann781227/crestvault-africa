@@ -20,9 +20,9 @@ from xrpl.wallet import Wallet
 load_dotenv()
 PORT = int(os.getenv("PORT", 3000))
 APP_URL = os.getenv("APP_URL", f"http://localhost:{PORT}").rstrip("/")
-ADMIN_MASTER_PIN = os.getenv("ADMIN_MASTER_PIN", "CREST2026")
+ADMIN_MASTER_PIN = os.getenv("ADMIN_MASTER_PIN", "")
 CORPORATE_FEE_WALLET = os.getenv("CORPORATE_FEE_WALLET", "rCrestVaultAfricaCorporateVault1111111")
-XRPL_MASTER_SEED = os.getenv("XRPL_MASTER_SEED", "sEd7oQeLn4Qj1cp3CwKRKyK8R826x1g").strip()
+XRPL_MASTER_SEED = os.getenv("XRPL_MASTER_SEED", "").strip()
 XRPL_RPC = "https://s.altnet.rippletest.net:51234"
 DB_FILE = "crestvault_clean_db.json"
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
