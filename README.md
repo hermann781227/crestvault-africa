@@ -20,10 +20,10 @@ Our live deployment connects directly to the **XRPL Testnet (`https://rippletest
 
 * **Live Escrow Lock (`EscrowCreate` — `tesSUCCESS`):**  
   `8A4981CD89A79FD0D5436D49A9B5C0DDD5765EE82D092F601D66F2C2314453D9`  
-  [View on XRPL Testnet Explorer](https://xrpl.org)
-* **Live Milestone Stablecoin Payout (`Payment` `7,000.00 RLUSD` — `tesSUCCESS`):**  
-  `5FDB7A24EBC55BF86D0D25BD99E9FA4E252BC93E1EBD869DE5248BC9B2D399C0`  
-  [View on XRPL Testnet Explorer](https://xrpl.org)
+  [View on XRPL Testnet Explorer](testnet.xrpl.org)
+* **Live Milestone Stablecoin Payout (`Payment` `105,000.00 RLUSD` — `tesSUCCESS`):**  
+  `21A35178B5E7385DA9308FF7E292882F74B072A84544C780357C0CBC918A1C67`  
+  [View on XRPL Testnet Explorer](testnet.xrpl.org)
 
 ---
 
