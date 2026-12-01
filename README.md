@@ -1,7 +1,7 @@
 # Crest Vault Africa
 ### Non-Custodial Cross-Border Trade Clearing, Anti-Counterfeit Passports & Regulatory Tax OS on the XRP Ledger
 
-**Live Prototype:** [https://onrender.com](https://onrender.com)  
+**Live Prototype:** [https://crestvault-africa.onrender.com](https://crestvault-africa.onrender.com)  
 **Target Markets:** Uganda (UGX), Kenya (KES), Nigeria (NGN), South Africa (ZAR), Rwanda (RWF), Ghana (GHS), UAE (AED)
 
 ---
@@ -70,6 +70,6 @@ uvicorn main:app --host 0.0.0.0 --port 3000
 
 ### Environment Variables
 * `PORT`: Server port (default `3000`)
-* `APP_URL`: Public base URL for scannable QR verification links (e.g., `https://onrender.com`)
+* `APP_URL`: Public base URL for scannable QR verification links (e.g., `https://crestvault-africa.onrender.com`)
 * `ADMIN_MASTER_PIN`: Master PIN for Level 6 Owner Console
 * `XRPL_MASTER_SEED`: Testnet sandbox relayer seed (removed in production when live off-ramp API keys are active)
